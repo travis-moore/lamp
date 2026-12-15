@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.FCStd1
+*.FCBak
+cad/generated/*.log
+

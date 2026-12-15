@@ -1,0 +1,23 @@
+"""Run in FreeCAD; set LAMP_ROOT if this repository is not ~/lamp."""
+import os
+from pathlib import Path
+import sys
+import traceback
+
+repo = Path(os.environ.get('LAMP_ROOT', str(Path.home() / 'lamp')))
+sys.path.insert(0, str(repo / 'tools'))
+try:
+    import build_freecad
+    build_freecad.main()
+except Exception:
+    (repo / 'cad/generated').mkdir(parents=True, exist_ok=True)
+    (repo / 'cad/generated/build_error.log').write_text(traceback.format_exc())
+    raise
+finally:
+    if os.environ.get('LAMP_CLOSE_AFTER_BUILD') == '1':
+        import FreeCAD as App
+        for name in list(App.listDocuments()):
+            if name.startswith('Lamp_'):
+                App.closeDocument(name)
+        from PySide import QtCore
+        QtCore.QTimer.singleShot(100, __import__('FreeCADGui').getMainWindow().close)

@@ -1,0 +1,49 @@
+{
+  "revision": "concept-01",
+  "units": "mm",
+  "lamp": {
+    "overall_heights": [520, 620],
+    "shade_height": 160,
+    "shade_outer_width": 80,
+    "shade_outer_depth": 60,
+    "shade_corner_radius": 10,
+    "frame_wire_diameter": 1.2
+  },
+  "base": {
+    "outer_diameter": 100,
+    "height": 30,
+    "wall": 3,
+    "top_thickness": 4,
+    "stem_hole_diameter": 10.2,
+    "switch_hole_diameter_trial": 6.5,
+    "switch_offset_x": 33,
+    "cable_exit_diameter_trial": 5.5,
+    "cable_exit_z": 9
+  },
+  "stem": {
+    "outer_diameter_nominal": 10,
+    "tube_wall_nominal": 1,
+    "base_insertion_trial": 14,
+    "collar_insertion_trial": 15
+  },
+  "collar": {
+    "outer_diameter": 25,
+    "height": 26,
+    "top_lip_diameter": 28,
+    "top_lip_height": 2,
+    "stem_bore_diameter_trial": 10.2,
+    "upper_recess_diameter_trial": 17,
+    "upper_recess_depth_trial": 9,
+    "set_screw_pilot_diameter_trial": 2.5,
+    "set_screw_z": 8
+  },
+  "jig": {
+    "bed_width": 110,
+    "bed_depth": 90,
+    "bed_thickness": 4,
+    "form_height": 12,
+    "corner_mount_hole_diameter": 4.5,
+    "corner_mount_offset": 6,
+    "wire_bend_allowance_trial": 0.4
+  }
+}
