@@ -9,6 +9,7 @@ not a fabrication or electrical drawing.
 ## Start here
 
 - [Dimensions and open decisions](docs/DESIGN.md)
+- [Component sources and machining quote package](docs/SOURCING.md)
 - [CAD parameters](cad/parameters.json) — all dimensions in millimetres
 - [FreeCAD files and regeneration](cad/README.md)
 
